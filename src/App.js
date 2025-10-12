@@ -5,13 +5,12 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
-import SMEJobForm from "./pages/SMEJobForm";
-import SMEOrders from "./pages/SMEOrders";
-
 import VendorLogin from "./pages/VendorLogin";
 import VendorRegister from "./pages/VendorRegister";
 import VendorDashboard from "./pages/VendorDashboard";
 import VendorMachines from "./pages/VendorMachines";
+import SMEdashboard from "./pages/SMEdashboard1";
+
 
 function App() {
   return (
@@ -22,8 +21,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
-          <Route path="/sme/job" element={<SMEJobForm />} />
-          <Route path="/sme/orders" element={<SMEOrders />} />
+          <Route path="/sme/dashboard" element={<SMEdashboard/>} />
 
           <Route path="/vendor/login" element={<VendorLogin />} />
           <Route path="/vendor/register" element={<VendorRegister />} />
